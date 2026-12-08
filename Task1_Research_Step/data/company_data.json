@@ -1,0 +1,50 @@
+
+
+
+{
+  "Acme Technologies": {
+    "news": "Recently expanded its digital operations",
+    "products": "Enterprise software and workflow tools",
+    "pain_points": "Improving operational efficiency"
+  },
+  "Bright Solutions": {
+    "news": "Announced a new IT services initiative",
+    "products": "IT consulting and managed services",
+    "pain_points": "Streamlining service delivery"
+  },
+  "CloudTech": {
+    "news": "Expanded its cloud service portfolio",
+    "products": "Cloud infrastructure solutions",
+    "pain_points": "Managing cloud operations efficiently"
+  },
+  "DataWorks": {
+    "news": "Introduced new data analytics capabilities",
+    "products": "Data reporting and analytics tools",
+    "pain_points": "Improving data processing workflows"
+  },
+  "Innovate Systems": {
+    "news": "Announced a software platform update",
+    "products": "Business software solutions",
+    "pain_points": "Simplifying software operations"
+  },
+  "NextGen Digital": {
+    "news": "Expanded its digital services offering",
+    "products": "Digital transformation services",
+    "pain_points": "Managing multiple digital workflows"
+  },
+  "SmartFlow": {
+    "news": "Introduced workflow automation features",
+    "products": "Workflow automation tools",
+    "pain_points": "Reducing repetitive manual work"
+  },
+  "TechNova": {
+    "news": "Announced an enterprise technology initiative",
+    "products": "Enterprise technology solutions",
+    "pain_points": "Improving business process efficiency"
+  },
+  "FutureSoft": {
+    "news": "Released an updated software solution",
+    "products": "Software development solutions",
+    "pain_points": "Managing software delivery workflows"
+  }
+}

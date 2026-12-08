@@ -1,0 +1,18 @@
+TASK 2: PERSONALISED EMAIL DRAFTING
+==================================================
+
+Run ID: run_2026_001
+Prospects loaded: 10
+Emails created: 10
+Email status: DRAFT
+Pydantic validation: ENABLED
+Grounding guardrail: ENABLED
+A/B subject lines: ENABLED
+
+FIVE-DRAFT EVALUATION
+--------------------------------------------------
+Acme Technologies | Relevance: 5/5 | Tone: 5/5 | Accuracy: 5/5 | Average: 5.0/5
+Bright Solutions | Relevance: 4/5 | Tone: 5/5 | Accuracy: 5/5 | Average: 4.67/5
+CloudTech | Relevance: 5/5 | Tone: 4/5 | Accuracy: 5/5 | Average: 4.67/5
+DataWorks | Relevance: 4/5 | Tone: 5/5 | Accuracy: 5/5 | Average: 4.67/5
+Innovate Systems | Relevance: 4/5 | Tone: 4/5 | Accuracy: 5/5 | Average: 4.33/5

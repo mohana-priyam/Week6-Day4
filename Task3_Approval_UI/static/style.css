@@ -1,0 +1,87 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    margin: 0;
+    color: #263238;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #17365d;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status {
+    background: #fff0c2;
+    padding: 7px 13px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccd2dc;
+    border-radius: 5px;
+}
+
+button {
+    border: 0;
+    padding: 10px 18px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.approve { background: #198754; }
+.edit { background: #0d6efd; }
+.reject { background: #dc3545; }
+
+details {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 6px;
+    min-width: 180px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.message {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.success { background: #d1e7dd; }
+.error { background: #f8d7da; }

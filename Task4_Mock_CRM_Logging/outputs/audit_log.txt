@@ -1,0 +1,26 @@
+[2026-12-08T14:13:06] [RUN: run_2026_001] CRM database initialized
+[2026-12-08T14:13:06] [RUN: run_2026_001] Loaded 10 email records
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: Acme Technologies | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: Bright Solutions | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: CloudTech | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: DataWorks | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: Innovate Systems | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: NextGen Digital | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: SmartFlow | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: TechNova | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: FutureSoft | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] SKIPPED: NoResearch Labs | Approval required
+[2026-12-08T14:13:06] [RUN: run_2026_001] PROCESS COMPLETED | CRM rows for run: 0
+[2026-12-08T14:17:13] [RUN: run_2026_001] CRM database initialized
+[2026-12-08T14:17:13] [RUN: run_2026_001] Loaded 10 email records
+[2026-12-08T14:17:13] [RUN: run_2026_001] SENT + CRM LOGGED: Acme Technologies | Prospect ID: 1
+[2026-12-08T14:17:13] [RUN: run_2026_001] SENT + CRM LOGGED: Bright Solutions | Prospect ID: 2
+[2026-12-08T14:17:13] [RUN: run_2026_001] SENT + CRM LOGGED: CloudTech | Prospect ID: 3
+[2026-12-08T14:17:13] [RUN: run_2026_001] REJECTED: DataWorks | No CRM activity created
+[2026-12-08T14:17:13] [RUN: run_2026_001] SENT + CRM LOGGED: Innovate Systems | Prospect ID: 5
+[2026-12-08T14:17:13] [RUN: run_2026_001] SKIPPED: NextGen Digital | Approval required
+[2026-12-08T14:17:13] [RUN: run_2026_001] SKIPPED: SmartFlow | Approval required
+[2026-12-08T14:17:13] [RUN: run_2026_001] SKIPPED: TechNova | Approval required
+[2026-12-08T14:17:13] [RUN: run_2026_001] SKIPPED: FutureSoft | Approval required
+[2026-12-08T14:17:13] [RUN: run_2026_001] SKIPPED: NoResearch Labs | Approval required
+[2026-12-08T14:17:13] [RUN: run_2026_001] PROCESS COMPLETED | CRM rows for run: 4

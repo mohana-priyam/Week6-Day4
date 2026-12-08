@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Approval Dashboard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Email Approval Dashboard</h1>
+    <p>Review, edit, approve or reject personalised email drafts.</p>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for category, message in messages %}
+        <div class="message {{ category }}">{{ message }}</div>
+      {% endfor %}
+    {% endwith %}
+
+    {% for email in emails %}
+    <div class="card">
+        <div class="card-heading">
+            <h2>{{ email.company }}</h2>
+            <span class="status">{{ email.status }}</span>
+        </div>
+
+        <p><strong>Research summary:</strong><br>
+           {{ email.research_summary }}</p>
+        <p><strong>Subject:</strong> {{ email.subject }}</p>
+        <p><strong>Body:</strong><br>{{ email.body }}</p>
+
+        {% if email.status == "DRAFT" %}
+        <div class="actions">
+            <form method="POST"
+                  action="{{ url_for('approve', email_id=email.id) }}">
+                <input name="reviewer" placeholder="Reviewer name" required>
+                <button class="approve">Approve</button>
+            </form>
+
+            <details>
+                <summary>Edit and Approve</summary>
+                <form method="POST"
+                      action="{{ url_for('edit_approve', email_id=email.id) }}">
+                    <input name="reviewer" placeholder="Reviewer name" required>
+                    <input name="subject" value="{{ email.subject }}" required>
+                    <textarea name="body" rows="6" required>{{ email.body }}</textarea>
+                    <button class="edit">Save and Approve</button>
+                </form>
+            </details>
+
+            <details>
+                <summary>Reject</summary>
+                <form method="POST"
+                      action="{{ url_for('reject', email_id=email.id) }}">
+                    <input name="reviewer" placeholder="Reviewer name" required>
+                    <textarea name="reason" placeholder="Reason for rejection"
+                              required></textarea>
+                    <button class="reject">Reject Draft</button>
+                </form>
+            </details>
+        </div>
+        {% else %}
+            <p><strong>Decision:</strong> {{ email.status }}</p>
+        {% endif %}
+    </div>
+    {% else %}
+        <p>No email records found.</p>
+    {% endfor %}
+</div>
+</body>
+</html>
